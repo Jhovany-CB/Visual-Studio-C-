@@ -1,0 +1,17 @@
+C:\Users\Jhovany\source\repos\papeldibujo\bin\Debug\net10.0-windows\papeldibujo.exe
+C:\Users\Jhovany\source\repos\papeldibujo\bin\Debug\net10.0-windows\papeldibujo.deps.json
+C:\Users\Jhovany\source\repos\papeldibujo\bin\Debug\net10.0-windows\papeldibujo.runtimeconfig.json
+C:\Users\Jhovany\source\repos\papeldibujo\bin\Debug\net10.0-windows\papeldibujo.dll
+C:\Users\Jhovany\source\repos\papeldibujo\bin\Debug\net10.0-windows\papeldibujo.pdb
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.Form1.resources
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.csproj.GenerateResource.cache
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.AssemblyInfoInputs.cache
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.AssemblyInfo.cs
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.csproj.CoreCompileInputs.cache
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.dll
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\refint\papeldibujo.dll
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.pdb
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.genruntimeconfig.cache
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\ref\papeldibujo.dll
+C:\Users\Jhovany\source\repos\papeldibujo\obj\Debug\net10.0-windows\papeldibujo.Properties.Resources.resources
